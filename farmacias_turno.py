@@ -11,7 +11,7 @@ Uso:
     python farmacias_turno.py --debug        -> guarda archivos para revisar si algo no anda
 
 Genera: farmacias_turno.json
-Fuente: Colegio de Farmaceuticos de Tucuman - cofatuc.org.ar/farmacias-de-turno/
+Fuente: Colegio de Farmaceuticos de Tucuman - cofatuc.org.ar/farmacias-de-turno-2/
 No necesita instalar nada: usa solo librerias que ya vienen con Python.
 """
 
@@ -24,7 +24,10 @@ import urllib.request
 from datetime import datetime
 from html.parser import HTMLParser
 
-URL = "https://cofatuc.org.ar/farmacias-de-turno/"
+URL = "https://cofatuc.org.ar/farmacias-de-turno-2/"
+# Direcciones posibles de la pagina (el Colegio la cambio en nov. 2026).
+URLS = [URL, "https://cofatuc.org.ar/farmacias-de-turno/"]
+INICIO = "https://cofatuc.org.ar/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (bot-farmacias-tucuman)"}
 CARPETA = os.path.dirname(os.path.abspath(__file__))
 SALIDA = os.path.join(CARPETA, "farmacias_turno.json")
@@ -106,10 +109,97 @@ class ExtractorDeLineas(HTMLParser):
             self.actual.append(data)
 
 
-def descargar():
-    req = urllib.request.Request(URL, headers=HEADERS)
+def descargar(url=URL):
+    req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", errors="replace")
+
+
+# ---------------------------------------------------------------- pagina nueva (nov. 2026)
+
+class ExtractorTarjetas(HTMLParser):
+    """Lee el formato nuevo de cofatuc: una <section class="fdt-loc"> por localidad
+    y una <article class="fdt-card"> por farmacia."""
+
+    def __init__(self):
+        super().__init__()
+        self.farmacias = {}
+        self.fecha = None
+        self.localidad = None
+        self.card = None
+        self.campo = None     # "nombre", "direccion", "telefono" o "titulo"
+        self.texto = []
+        self.label = 0
+        self.titulo = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        clases = (a.get("class") or "").split()
+        if "fdt" in clases and a.get("data-config"):
+            try:
+                vig = json.loads(a["data-config"]).get("vigente") or ""
+                y, m, d = vig.split("-")
+                self.fecha = f"{d}/{m}/{y}"
+            except Exception:
+                pass
+        if tag == "h2" and "fdt-titulo" in clases:
+            self.campo, self.titulo = "titulo", []
+        elif tag == "section" and "fdt-loc" in clases:
+            self.localidad = (a.get("data-loc") or "").strip()
+        elif tag == "article" and "fdt-card" in clases:
+            self.card = {"nombre": "", "telefono": "", "direccion": ""}
+        elif self.card is not None:
+            if tag == "h4" and "fdt-card-name" in clases:
+                self.campo, self.texto = "nombre", []
+            elif tag == "span" and "fdt-card-label" in clases:
+                self.label += 1
+            elif tag == "span" and self.campo is None and not self.card["direccion"]:
+                self.campo, self.texto = "direccion", []
+            elif tag == "a" and (a.get("href") or "").startswith("tel:"):
+                self.campo, self.texto = "telefono", []
+
+    def handle_endtag(self, tag):
+        if self.campo == "titulo" and tag == "h2":
+            m = re.search(r"(\d{1,2}/\d{1,2}/\d{4})", "".join(self.titulo))
+            if m and not self.fecha:
+                self.fecha = m.group(1)
+            self.campo = None
+        elif tag == "span" and self.label:
+            self.label -= 1
+        elif self.card is not None and self.campo and (
+                (self.campo == "nombre" and tag == "h4") or
+                (self.campo == "direccion" and tag == "span") or
+                (self.campo == "telefono" and tag == "a")):
+            valor = " ".join("".join(self.texto).split())
+            if self.campo == "telefono" and self.card["telefono"]:
+                valor = self.card["telefono"] + " / " + valor
+            self.card[self.campo] = valor
+            self.campo = None
+        elif tag == "article" and self.card is not None:
+            if self.card["nombre"] and self.localidad:
+                loc = buscar_localidad(self.localidad) or self.localidad
+                self.farmacias.setdefault(loc, []).append(self.card)
+            self.card = None
+        elif tag == "section":
+            self.localidad = self.localidad if self.card is not None else None
+
+    def handle_data(self, data):
+        if self.campo == "titulo":
+            self.titulo.append(data)
+        elif self.campo and not self.label:
+            self.texto.append(data)
+
+
+def urls_a_probar():
+    """Las direcciones conocidas, mas cualquier link 'farmacias-de-turno' de la portada."""
+    urls = list(URLS)
+    try:
+        for href in re.findall(r'href="(https://cofatuc\.org\.ar/farmacias-de-turno[^"]*)"', descargar(INICIO)):
+            if href not in urls:
+                urls.insert(0, href)
+    except Exception:
+        pass
+    return urls
 
 
 # ---------------------------------------------------------------- interpretar
@@ -262,18 +352,30 @@ def main():
     debug = "--debug" in sys.argv
 
     print("Leyendo farmacias de turno de cofatuc.org.ar...")
-    try:
-        html = descargar()
-    except Exception as e:
-        print(f"No pude abrir la pagina: {e}")
-        return
-
+    html, fecha, farmacias, total, fuente = "", None, {}, 0, URL
     extractor = ExtractorDeLineas()
-    extractor.feed(html)
-    extractor.cortar()
-    fecha, farmacias = interpretar(extractor.lineas)
-
-    total = sum(len(v) for v in farmacias.values())
+    for url in urls_a_probar():
+        try:
+            html = descargar(url)
+        except Exception as e:
+            print(f"No pude abrir {url}: {e}")
+            continue
+        if "fdt-card" in html:                       # formato nuevo
+            tarjetas = ExtractorTarjetas()
+            tarjetas.feed(html)
+            fecha, farmacias = tarjetas.fecha, tarjetas.farmacias
+        else:                                         # formato anterior
+            extractor = ExtractorDeLineas()
+            extractor.feed(html)
+            extractor.cortar()
+            fecha, farmacias = interpretar(extractor.lineas)
+        total = sum(len(v) for v in farmacias.values())
+        if total:
+            fuente = url
+            break
+    if not html:
+        print("No pude abrir la pagina del Colegio.")
+        return
     if debug or total == 0:
         with open(os.path.join(CARPETA, "debug_pagina.html"), "w", encoding="utf-8") as f:
             f.write(html)
@@ -288,7 +390,7 @@ def main():
     datos = {
         "fecha": fecha or datetime.now().strftime("%d/%m/%Y"),
         "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
-        "fuente": URL,
+        "fuente": fuente,
         "actualizado": datetime.now().strftime("%d/%m/%Y %H:%M"),
         "localidades": farmacias,
     }
