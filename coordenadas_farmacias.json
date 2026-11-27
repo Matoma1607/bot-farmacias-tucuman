@@ -3118,5 +3118,29 @@
     "nombre": "FARMAGREEN II",
     "direccion": "benito macias y anacleto tobar",
     "localidad": "Tafí Viejo"
+  },
+  "monteros|mariano moreno 270|monteros": {
+    "lat": -27.2520966,
+    "lon": -65.555217,
+    "aproximada": false,
+    "nombre": "MONTEROS",
+    "direccion": "Mariano Moreno 270",
+    "localidad": "Monteros"
+  },
+  "selecta|av belgrano 3901|san miguel de tucuman": {
+    "lat": -26.8086211,
+    "lon": -65.251272,
+    "aproximada": false,
+    "nombre": "SELECTA",
+    "direccion": "Av. Belgrano 3901",
+    "localidad": "San Miguel de Tucumán"
+  },
+  "villa carmela|camino del peru y los pinos|villa carmela": {
+    "lat": -26.7896676,
+    "lon": -65.2560394,
+    "aproximada": true,
+    "nombre": "VILLA CARMELA",
+    "direccion": "Camino del Perú y Los Pinos",
+    "localidad": "Villa Carmela"
   }
 }
