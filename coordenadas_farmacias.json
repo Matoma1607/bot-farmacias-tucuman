@@ -3142,5 +3142,29 @@
     "nombre": "VILLA CARMELA",
     "direccion": "Camino del Perú y Los Pinos",
     "localidad": "Villa Carmela"
+  },
+  "hygeia|av roca 205 loc 6|lules": {
+    "lat": -26.9320133,
+    "lon": -65.3384391,
+    "aproximada": false,
+    "nombre": "HYGEIA",
+    "direccion": "Av. Roca 205 - Loc. 6",
+    "localidad": "Lules"
+  },
+  "santa maria hospital|ignacio sarroza 193 esq sarmiento|monteros": {
+    "lat": -27.1618002,
+    "lon": -65.4913808,
+    "aproximada": false,
+    "nombre": "SANTA MARIA HOSPITAL",
+    "direccion": "IGNACIO SARROZA 193 ESQ. SARMIENTO",
+    "localidad": "Monteros"
+  },
+  "plazoleta lomas de tafi|sector xiv mza 9 casa|tafi viejo": {
+    "lat": -26.7795013,
+    "lon": -65.2293471,
+    "aproximada": false,
+    "nombre": "PLAZOLETA LOMAS DE TAFI",
+    "direccion": "SECTOR XIV- MZA 9- CASA",
+    "localidad": "Tafí Viejo"
   }
 }
