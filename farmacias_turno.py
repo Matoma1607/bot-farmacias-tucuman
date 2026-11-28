@@ -43,6 +43,7 @@ LOCALIDADES = [
     "San Andrés", "Cevil Redondo", "Colombres", "Garmendia", "Acheral", "Santa Ana",
     "Villa Mariano Moreno", "El Mollar", "Raco", "Ticucho", "Mancopa", "Campo de Herrera",
     "Los Sarmientos", "Arcadia", "Romera Pozo", "Lastenia", "Cebil Redondo",
+    "El Colmenar", "Los Gutiérrez",
 ]
 
 ETIQUETAS = re.compile(r"^(tel(efono|éfono)?s?|tel\.|cel(ular)?|direcci[oó]n|dir\.?|domicilio)\s*[:.\-]?\s*",
