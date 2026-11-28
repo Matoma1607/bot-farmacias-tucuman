@@ -1,158 +1,190 @@
 {
-  "fecha": "27/11/2026",
+  "fecha": "28/11/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "27/11/2026 23:51",
+  "actualizado": "28/11/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "E&A",
-        "telefono": "",
-        "direccion": "Av. Mitre 1575 - Loc. 3 y 4"
+        "nombre": "NUEVA",
+        "telefono": "03865-483764",
+        "direccion": "AV.SARMIENTO 1301"
       }
     ],
-    "Alderetes": [
+    "Banda del Río Salí": [
       {
-        "nombre": "ANGAR",
-        "telefono": "4940350",
-        "direccion": "Av. Rivadavia y Benjamín Araoz"
+        "nombre": "MARTINIANO",
+        "telefono": "4260918",
+        "direccion": "Dorrego 298"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "SAN JORGE",
-        "telefono": "03814820597",
-        "direccion": "AV.FERNANDO PEDRO RIERA 240"
+        "nombre": "PAOLA",
+        "telefono": "03814820354",
+        "direccion": "GARCIA FERNANDEZ 239"
       }
     ],
     "Concepción": [
       {
-        "nombre": "VIRGEN DEL ROSARIO S.C.S.",
-        "telefono": "03865424064",
-        "direccion": "ITALIA 1211"
+        "nombre": "SAN VALENTIN",
+        "telefono": "03865-424900",
+        "direccion": "24 DE SETIEMBRE 1498"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "LOS ALISOS",
-        "telefono": "03863 - 462103",
-        "direccion": "LAPRIDA 185"
+        "nombre": "UNION",
+        "telefono": "03863-461963",
+        "direccion": "SARMIENTO 136"
       },
       {
-        "nombre": "RENACER",
-        "telefono": "3816023779",
-        "direccion": "Av. Alem 700"
+        "nombre": "PEREIRA",
+        "telefono": "",
+        "direccion": "SAN MARTIN 354"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "SAN ANTONIO",
-        "telefono": "3865689020",
-        "direccion": "ALEM 710"
+        "nombre": "ALBERDI",
+        "telefono": "03865 - 472962",
+        "direccion": "Rivadavia 585"
       },
       {
-        "nombre": "VIRGEN DEL VALLE",
-        "telefono": "03865 - 471683",
-        "direccion": "Catamarca 276"
+        "nombre": "FLORES",
+        "telefono": "3865602989",
+        "direccion": "Brown 430"
+      }
+    ],
+    "La Cocha": [
+      {
+        "nombre": "INDEPENDENCIA S.H.",
+        "telefono": "03865-496013",
+        "direccion": "San Martin 93 - Bº Centro"
+      }
+    ],
+    "Lastenia": [
+      {
+        "nombre": "ALQUIMIA",
+        "telefono": "",
+        "direccion": "PJE CASEROS S/N - RUTA 306 KM2.5"
       }
     ],
     "Lules": [
       {
-        "nombre": "HYGEIA",
-        "telefono": "0381 - 4815883",
-        "direccion": "Av. Roca 205 - Loc. 6"
+        "nombre": "TURI",
+        "telefono": "03814811736/1",
+        "direccion": "BELGRANO 203"
       }
     ],
     "Monteros": [
       {
-        "nombre": "MONTEROS",
+        "nombre": "COLON",
         "telefono": "",
-        "direccion": "Mariano Moreno 270"
-      },
-      {
-        "nombre": "SANTA MARIA HOSPITAL",
-        "telefono": "3863428947",
-        "direccion": "IGNACIO SARROZA 193 ESQ. SARMIENTO"
+        "direccion": "Colon 345"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "MABEL",
-        "telefono": "4292574",
-        "direccion": "Matheu 152"
+        "nombre": "DEL CERRO",
+        "telefono": "3815970321",
+        "direccion": "México 3525"
       },
       {
-        "nombre": "NUEVA DIZA",
-        "telefono": "2308584",
-        "direccion": "Ayacucho 2500"
+        "nombre": "ZAVALIA",
+        "telefono": "4277537",
+        "direccion": "Av. Siria 2181 L. 5"
       },
       {
-        "nombre": "SELECTA",
-        "telefono": "2304294",
-        "direccion": "Av. Belgrano 3901"
+        "nombre": "LAS 2 NIÑAS",
+        "telefono": "4236587",
+        "direccion": "Lavalle 3202"
       },
       {
-        "nombre": "FRANCISCO",
+        "nombre": "MILAN",
         "telefono": "",
-        "direccion": "Camino del Peru 2079"
+        "direccion": "Suipacha 220"
       },
       {
-        "nombre": "SANTA FE",
+        "nombre": "PUNTO FARMAX",
+        "telefono": "3814543483",
+        "direccion": "Av. Sarmiento 765"
+      },
+      {
+        "nombre": "MILAN",
+        "telefono": "3815106366",
+        "direccion": "BATALLA DE SUIPACHA 220"
+      },
+      {
+        "nombre": "DEL PUEBLO SALTA",
         "telefono": "",
-        "direccion": "Santa Fe 302"
+        "direccion": "SALTA 298 LOCAL 5"
       },
       {
-        "nombre": "PLAZOLETA EL ABASTO",
-        "telefono": "4323710",
-        "direccion": "San Lorenzo 1902"
+        "nombre": "ROCA",
+        "telefono": "4240187",
+        "direccion": "Av. Roca 250"
       },
       {
-        "nombre": "MARTIN",
-        "telefono": "4860815",
-        "direccion": "Av. Gobernador del Campo 798"
+        "nombre": "DE JESUS EMANUEL",
+        "telefono": "4392905",
+        "direccion": "Rufino Cossio 1373"
       },
       {
-        "nombre": "LUMAHE",
-        "telefono": "4237625",
-        "direccion": "Santa Fe 1602"
+        "nombre": "LOS PINOS",
+        "telefono": "03814276376",
+        "direccion": "MUNECAS 2153"
       },
       {
-        "nombre": "ANDALUCIA",
-        "telefono": "4229177",
-        "direccion": "AV.COLON 3094"
+        "nombre": "PLAZOLETA OESTE",
+        "telefono": "4233419",
+        "direccion": "Av. Ejercito del Norte 505"
       }
     ],
     "Simoca": [
       {
-        "nombre": "SILVA",
-        "telefono": "03863 - 458010",
-        "direccion": "25 de Mayo y Belgrano"
+        "nombre": "THAYS",
+        "telefono": "",
+        "direccion": "Av. Congreso 798"
+      },
+      {
+        "nombre": "ALTO VERDE",
+        "telefono": "3863482164",
+        "direccion": "San Martin 229"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "SANTA RITA",
-        "telefono": "4616382",
-        "direccion": "Monteagudo 254"
+        "nombre": "MARISCAL",
+        "telefono": "3812108190",
+        "direccion": "PUEYRREDON 205"
       },
       {
-        "nombre": "PLAZOLETA LOMAS DE TAFI",
-        "telefono": "3208203",
-        "direccion": "SECTOR XIV- MZA 9- CASA"
-      }
-    ],
-    "Villa Carmela": [
+        "nombre": "LOS ALAMOS II",
+        "telefono": "3812193277",
+        "direccion": "Av. Roca 600"
+      },
       {
-        "nombre": "VILLA CARMELA",
+        "nombre": "LAS QUINTAS",
         "telefono": "",
-        "direccion": "Camino del Perú y Los Pinos"
+        "direccion": "Julio Cortazar S/Nº y Camino del Perú - Los Pocitos"
+      },
+      {
+        "nombre": "ROCIO",
+        "telefono": "",
+        "direccion": "Velez Sarfield 206"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "PLAZOLETA YERBA BUENA",
-        "telefono": "4251370",
-        "direccion": "AV. Aconquija 2099"
+        "nombre": "FARMAS FANZOLATO",
+        "telefono": "3816360434",
+        "direccion": "FANZOLATO S/N ESQUINA nICOLAS AVELLANEDA LOCAL 6"
+      },
+      {
+        "nombre": "LOS ALISOS",
+        "telefono": "4843736",
+        "direccion": "Av. Aconquija 2491"
       }
     ]
   }
