@@ -3166,5 +3166,21 @@
     "nombre": "PLAZOLETA LOMAS DE TAFI",
     "direccion": "SECTOR XIV- MZA 9- CASA",
     "localidad": "Tafí Viejo"
+  },
+  "ital farm|av mitre n 273|aguilares": {
+    "lat": -27.4320918,
+    "lon": -65.6189585,
+    "aproximada": false,
+    "nombre": "ITAL-FARM",
+    "direccion": "Av. Mitre N° 273",
+    "localidad": "Aguilares"
+  },
+  "san andres|santa fe 950|tafi viejo": {
+    "lat": -26.7352909,
+    "lon": -65.2658559,
+    "aproximada": false,
+    "nombre": "SAN ANDRES",
+    "direccion": "Santa Fe 950",
+    "localidad": "Tafí Viejo"
   }
 }
