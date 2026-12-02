@@ -1,158 +1,179 @@
 {
-  "fecha": "01/12/2026",
+  "fecha": "02/12/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "02/12/2026 09:23",
+  "actualizado": "02/12/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "SAN BENITO",
-        "telefono": "03865485173",
-        "direccion": "Domingo French 581"
-      },
+        "nombre": "NUESTRA SEÑORA DEL HUERTO",
+        "telefono": "3865698519",
+        "direccion": "Av. 9 de Julio 1176"
+      }
+    ],
+    "Alderetes": [
       {
-        "nombre": "SALUD",
-        "telefono": "3815195188",
-        "direccion": "Av. Belgrano 528 - Loc. 1"
+        "nombre": "SAN BENITO",
+        "telefono": "4942948",
+        "direccion": "Rivadavia 899"
       }
     ],
     "Banda del Río Salí": [
       {
-        "nombre": "DE LA ROSA SUR",
-        "telefono": "4263049",
-        "direccion": "Sargento Cabral 181"
+        "nombre": "MARIO BRAVO",
+        "telefono": "4872830",
+        "direccion": "Mario Bravo 934"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "SAN MARTIN",
-        "telefono": "03814820155",
-        "direccion": "SAN MARTIN 270"
+        "nombre": "SAN JORGE",
+        "telefono": "03814820597",
+        "direccion": "AV.FERNANDO PEDRO RIERA 240"
       }
     ],
     "Concepción": [
       {
-        "nombre": "FARMAPLUS II",
-        "telefono": "",
-        "direccion": "Heredia 737"
+        "nombre": "LA PERLA",
+        "telefono": "03865 23-1432",
+        "direccion": "España 1006"
       },
       {
-        "nombre": "SAN AGUSTIN",
-        "telefono": "",
-        "direccion": "Stewart Shipton y Octaviano Vera"
+        "nombre": "MARTIN",
+        "telefono": "03865-422286",
+        "direccion": "24 DE SETIEMBRE 2476"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "NTRA. SRA. DE FATIMA",
+        "nombre": "SAN RAMON",
         "telefono": "",
-        "direccion": "AV. SAN MARTIN Y PEDRO RIERA"
+        "direccion": "B. MITRE 445"
+      },
+      {
+        "nombre": "MAGNOLIAS",
+        "telefono": "3813584428",
+        "direccion": "Azcuénaga 504"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "LAS MARIAS",
+        "nombre": "AVENIDA ROSA MISTICA",
         "telefono": "",
-        "direccion": "Lucas Cordoba 62"
+        "direccion": "Av. Napoleon Marañon esq. 25 de Mayo"
       },
       {
-        "nombre": "ROBLES CENTRO",
-        "telefono": "03865472965",
-        "direccion": "LIDORO QUINTEROS 582"
+        "nombre": "BELGRANO",
+        "telefono": "",
+        "direccion": "12 de Octubre esq. Pje. Colon"
+      }
+    ],
+    "La Cocha": [
+      {
+        "nombre": "INDEPENDENCIA S.H.",
+        "telefono": "03865-496013",
+        "direccion": "San Martin 93 - Bº Centro"
+      }
+    ],
+    "Lastenia": [
+      {
+        "nombre": "EMI",
+        "telefono": "4263601",
+        "direccion": "Av. América 391"
       }
     ],
     "Lules": [
       {
-        "nombre": "DEL PILAR",
-        "telefono": "38158292",
-        "direccion": "Don Bosco 943"
+        "nombre": "GEDER",
+        "telefono": "03814811747",
+        "direccion": "BELGRANO 305"
       }
     ],
     "Monteros": [
       {
-        "nombre": "NUOVA",
-        "telefono": "",
-        "direccion": "Leandro Araoz 81"
-      }
-    ],
-    "San Andrés": [
-      {
-        "nombre": "LA CANDELARIA",
-        "telefono": "4854961",
-        "direccion": "Bº 470 Viviendas - Mz. Q. - C.18"
+        "nombre": "SAN FRANCISCO",
+        "telefono": "03863-428171",
+        "direccion": "COLON 246"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "FLORIDA",
-        "telefono": "4204557",
-        "direccion": "Felix de Olazabal 1318"
+        "nombre": "SAN LORENZO",
+        "telefono": "4326511",
+        "direccion": "AV. BELGRANO 3592/96"
       },
       {
-        "nombre": "MATE DE LUNA",
-        "telefono": "4302959",
-        "direccion": "24 de Septiembre 1399"
+        "nombre": "SUIPACHA NUEVA GENERACION",
+        "telefono": "4331529",
+        "direccion": "Santiago 1306"
       },
       {
-        "nombre": "SANTA CRUZ",
-        "telefono": "4361877",
-        "direccion": "Av. Independencia 1602"
+        "nombre": "NTRA. SRA.DE SHOENSTATT",
+        "telefono": "",
+        "direccion": "Fortunata Garcia 2498"
       },
       {
-        "nombre": "PILAR",
-        "telefono": "3816528212",
-        "direccion": "AV. CORONEL SUAREZ 1002"
+        "nombre": "SAN FELIPE",
+        "telefono": "2316723",
+        "direccion": "Laprida 530"
       },
       {
-        "nombre": "PLAZOLETA ARGENTINA",
-        "telefono": "3813020323",
-        "direccion": "avenida Roca 663"
+        "nombre": "MILUNO",
+        "telefono": "2308838",
+        "direccion": "Don Bosco 1871"
       },
       {
-        "nombre": "DEL JARDIN",
-        "telefono": "4221459-4005634",
-        "direccion": "Av. Siria 1305"
+        "nombre": "ARIES",
+        "telefono": "4830218",
+        "direccion": "Av. Alem 1280"
       },
       {
-        "nombre": "CELESTE",
-        "telefono": "4233423",
-        "direccion": "Bolivar 2825"
+        "nombre": "PLAZOLETA ESQUINA NORTE",
+        "telefono": "4224285 - 4217135",
+        "direccion": "Av. Juan B.Justo 949"
       },
       {
-        "nombre": "AUXILIADORA",
-        "telefono": "4217607",
-        "direccion": "Corrientes 64"
+        "nombre": "ELINA",
+        "telefono": "3173113",
+        "direccion": "Bolivar 560"
       }
     ],
     "Simoca": [
       {
-        "nombre": "SANTA CECILIA",
-        "telefono": "",
-        "direccion": "Av. Carlos Mario Burieque 76"
+        "nombre": "SAN LUIS GONZAGA",
+        "telefono": "3815333676",
+        "direccion": "SAN MARTIN 560"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "DE LA PLAZA",
-        "telefono": "4615331",
-        "direccion": "Congreso 538"
+        "nombre": "ORIO",
+        "telefono": "4610120",
+        "direccion": "Constitución 371"
       },
       {
-        "nombre": "GIRASOLES",
-        "telefono": "2660009",
-        "direccion": "Sector XX - Mza. 15 - Lomas de TafiC. 20"
+        "nombre": "LOS ALAMOS",
+        "telefono": "3812083221",
+        "direccion": "Peru Norte 744 - Loc. 3"
+      }
+    ],
+    "Villa Carmela": [
+      {
+        "nombre": "HELEN",
+        "telefono": "4930945",
+        "direccion": "Bº Oeste III"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "PLAZOLETA EL CRISTO",
-        "telefono": "4352657",
-        "direccion": "Av. Aconquija 1"
+        "nombre": "DEL VALLE",
+        "telefono": "2575113",
+        "direccion": "Solano Vera 175"
       },
       {
-        "nombre": "CERRO AZUL",
-        "telefono": "3815804085",
-        "direccion": "Av. 24 de Marzo y calle S/N"
+        "nombre": "INTEGRAL HEALTH",
+        "telefono": "3815696695",
+        "direccion": "Av. Perón 2250"
       }
     ]
   }

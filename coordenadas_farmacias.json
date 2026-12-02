@@ -3182,5 +3182,21 @@
     "nombre": "SAN ANDRES",
     "direccion": "Santa Fe 950",
     "localidad": "Tafí Viejo"
+  },
+  "emi|av america 391|lastenia": {
+    "lat": -26.8546799,
+    "lon": -65.1574187,
+    "aproximada": false,
+    "nombre": "EMI",
+    "direccion": "Av. América 391",
+    "localidad": "Lastenia"
+  },
+  "los alamos|peru norte 744 loc 3|tafi viejo": {
+    "lat": -26.7259977,
+    "lon": -65.2644498,
+    "aproximada": false,
+    "nombre": "LOS ALAMOS",
+    "direccion": "Peru Norte 744 - Loc. 3",
+    "localidad": "Tafí Viejo"
   }
 }
