@@ -1,179 +1,160 @@
 {
-  "fecha": "02/12/2026",
+  "fecha": "03/12/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "02/12/2026 11:44",
+  "actualizado": "03/12/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "NUESTRA SEÑORA DEL HUERTO",
-        "telefono": "3865698519",
-        "direccion": "Av. 9 de Julio 1176"
+        "nombre": "SAN MARTIN",
+        "telefono": "03865 - 481839",
+        "direccion": "Juan B. Alberdi 2395"
       }
     ],
     "Alderetes": [
       {
-        "nombre": "SAN BENITO",
-        "telefono": "4942948",
-        "direccion": "Rivadavia 899"
-      }
-    ],
-    "Banda del Río Salí": [
+        "nombre": "DEL ESTE 2 GUTIERREZ",
+        "telefono": "4945314",
+        "direccion": "Av. Rivadavia 2100"
+      },
       {
-        "nombre": "MARIO BRAVO",
-        "telefono": "4872830",
-        "direccion": "Mario Bravo 934"
+        "nombre": "SAN JOSE",
+        "telefono": "3814729357",
+        "direccion": "Av. Eva Peron esq. Manuela Pedraza"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "SAN JORGE",
-        "telefono": "03814820597",
-        "direccion": "AV.FERNANDO PEDRO RIERA 240"
+        "nombre": "PAOLA",
+        "telefono": "03814820354",
+        "direccion": "GARCIA FERNANDEZ 239"
       }
     ],
     "Concepción": [
       {
-        "nombre": "LA PERLA",
-        "telefono": "03865 23-1432",
-        "direccion": "España 1006"
-      },
-      {
-        "nombre": "MARTIN",
-        "telefono": "03865-422286",
-        "direccion": "24 DE SETIEMBRE 2476"
+        "nombre": "SAN CAMILO DE LELIS",
+        "telefono": "03865 - 426498",
+        "direccion": "24 de Septiembre 1473"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "SAN RAMON",
+        "nombre": "SAN JUAN",
         "telefono": "",
-        "direccion": "B. MITRE 445"
+        "direccion": "San Martin 349"
       },
       {
-        "nombre": "MAGNOLIAS",
-        "telefono": "3813584428",
-        "direccion": "Azcuénaga 504"
+        "nombre": "SAN NICOLAS",
+        "telefono": "",
+        "direccion": "Bartolomé Mitre al 600"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "AVENIDA ROSA MISTICA",
+        "nombre": "VASOVI SCS",
         "telefono": "",
-        "direccion": "Av. Napoleon Marañon esq. 25 de Mayo"
+        "direccion": "CAMPERO 514"
       },
       {
-        "nombre": "BELGRANO",
-        "telefono": "",
-        "direccion": "12 de Octubre esq. Pje. Colon"
+        "nombre": "MARIA ROSA MISTICA",
+        "telefono": "03865-471455",
+        "direccion": "AV.SARMIENTO 235"
       }
     ],
     "La Cocha": [
       {
-        "nombre": "INDEPENDENCIA S.H.",
-        "telefono": "03865-496013",
-        "direccion": "San Martin 93 - Bº Centro"
-      }
-    ],
-    "Lastenia": [
-      {
-        "nombre": "EMI",
-        "telefono": "4263601",
-        "direccion": "Av. América 391"
+        "nombre": "SANTA TERESITA",
+        "telefono": "03865-496163",
+        "direccion": "SARMIENTO 69"
       }
     ],
     "Lules": [
       {
-        "nombre": "GEDER",
-        "telefono": "03814811747",
-        "direccion": "BELGRANO 305"
+        "nombre": "BRAHIM",
+        "telefono": "03814811570",
+        "direccion": "BELGRANO 31"
       }
     ],
     "Monteros": [
       {
-        "nombre": "SAN FRANCISCO",
-        "telefono": "03863-428171",
-        "direccion": "COLON 246"
+        "nombre": "CENTRAL",
+        "telefono": "03863 - 426835",
+        "direccion": "COLON 38"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "SAN LORENZO",
-        "telefono": "4326511",
-        "direccion": "AV. BELGRANO 3592/96"
+        "nombre": "DEL AHORRO",
+        "telefono": "4340245",
+        "direccion": "Av. Ejercito del Norte 2695 - Loc. 2"
       },
       {
-        "nombre": "SUIPACHA NUEVA GENERACION",
-        "telefono": "4331529",
-        "direccion": "Santiago 1306"
+        "nombre": "MUÑECAS",
+        "telefono": "2321924",
+        "direccion": "Congreso 1088"
       },
       {
-        "nombre": "NTRA. SRA.DE SHOENSTATT",
+        "nombre": "RAMIS",
+        "telefono": "4512875",
+        "direccion": "Mendoza 2525"
+      },
+      {
+        "nombre": "SANTA ROSA",
+        "telefono": "4277187",
+        "direccion": "Av. Republica del Líbano 1954"
+      },
+      {
+        "nombre": "PUEYRREDON",
+        "telefono": "4362272",
+        "direccion": "Pueyrredon 2062"
+      },
+      {
+        "nombre": "DEL PUEBLO JUAN B. JUSTO",
         "telefono": "",
-        "direccion": "Fortunata Garcia 2498"
+        "direccion": "Av. Juan B. Justo 1361"
       },
       {
-        "nombre": "SAN FELIPE",
-        "telefono": "2316723",
-        "direccion": "Laprida 530"
+        "nombre": "SUSY",
+        "telefono": "",
+        "direccion": "AV, REPUBLICA DEL LIBANO 1405"
       },
       {
-        "nombre": "MILUNO",
-        "telefono": "2308838",
-        "direccion": "Don Bosco 1871"
-      },
-      {
-        "nombre": "ARIES",
-        "telefono": "4830218",
-        "direccion": "Av. Alem 1280"
-      },
-      {
-        "nombre": "PLAZOLETA ESQUINA NORTE",
-        "telefono": "4224285 - 4217135",
-        "direccion": "Av. Juan B.Justo 949"
-      },
-      {
-        "nombre": "ELINA",
-        "telefono": "3173113",
-        "direccion": "Bolivar 560"
+        "nombre": "ALBA",
+        "telefono": "4223073",
+        "direccion": "Av. Sarmiento 955"
       }
     ],
     "Simoca": [
       {
-        "nombre": "SAN LUIS GONZAGA",
-        "telefono": "3815333676",
-        "direccion": "SAN MARTIN 560"
+        "nombre": "NATIVA",
+        "telefono": "3812377763",
+        "direccion": "Av. Belgrano 150 - Loc. 1"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "ORIO",
-        "telefono": "4610120",
-        "direccion": "Constitución 371"
-      },
-      {
-        "nombre": "LOS ALAMOS",
-        "telefono": "3812083221",
-        "direccion": "Peru Norte 744 - Loc. 3"
+        "nombre": "LA NUEVA MAGISTRAL",
+        "telefono": "4614681",
+        "direccion": "Congreso 801"
       }
     ],
     "Villa Carmela": [
       {
-        "nombre": "HELEN",
-        "telefono": "4930945",
-        "direccion": "Bº Oeste III"
+        "nombre": "NAMUNCURA 3",
+        "telefono": "3814195498",
+        "direccion": "Ruta 315, Km 8.5"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "DEL VALLE",
-        "telefono": "2575113",
-        "direccion": "Solano Vera 175"
+        "nombre": "CRISTO REY V",
+        "telefono": "3815167482",
+        "direccion": "Boulevar 9 de julio 1200"
       },
       {
-        "nombre": "INTEGRAL HEALTH",
-        "telefono": "3815696695",
-        "direccion": "Av. Perón 2250"
+        "nombre": "PLAZOLETA LOBO DE LA VEGA",
+        "telefono": "03814500444",
+        "direccion": "LOBO DE LA VEGA 1090"
       }
     ]
   }
