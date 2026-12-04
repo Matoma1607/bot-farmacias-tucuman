@@ -3198,5 +3198,13 @@
     "nombre": "LOS ALAMOS",
     "direccion": "Peru Norte 744 - Loc. 3",
     "localidad": "Tafí Viejo"
+  },
+  "yerba buena|av pte peron y camino del peru|yerba buena": {
+    "lat": -26.774309,
+    "lon": -65.2749254,
+    "aproximada": true,
+    "nombre": "YERBA BUENA",
+    "direccion": "Av. Pte. Perón y Camino del Perú",
+    "localidad": "Yerba Buena"
   }
 }
