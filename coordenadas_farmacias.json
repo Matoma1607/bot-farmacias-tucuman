@@ -3206,5 +3206,61 @@
     "nombre": "YERBA BUENA",
     "direccion": "Av. Pte. Perón y Camino del Perú",
     "localidad": "Yerba Buena"
+  },
+  "lamadrid|lamadrid 1391|san miguel de tucuman": {
+    "lat": -26.8346498,
+    "lon": -65.2197431,
+    "aproximada": false,
+    "nombre": "LAMADRID",
+    "direccion": "Lamadrid 1391",
+    "localidad": "San Miguel de Tucumán"
+  },
+  "limay|paraguay 4565|san miguel de tucuman": {
+    "lat": -26.7986801,
+    "lon": -65.2539601,
+    "aproximada": false,
+    "nombre": "LIMAY",
+    "direccion": "Paraguay 4565",
+    "localidad": "San Miguel de Tucumán"
+  },
+  "maricel|junin 1280|san miguel de tucuman": {
+    "lat": -26.8127969,
+    "lon": -65.20505,
+    "aproximada": false,
+    "nombre": "MARICEL",
+    "direccion": "Junin 1280",
+    "localidad": "San Miguel de Tucumán"
+  },
+  "primavera norte|monteagudo 602|san miguel de tucuman": {
+    "lat": -26.8235618,
+    "lon": -65.1984077,
+    "aproximada": false,
+    "nombre": "PRIMAVERA NORTE",
+    "direccion": "Monteagudo 602",
+    "localidad": "San Miguel de Tucumán"
+  },
+  "catedral ii|san martin 565|san miguel de tucuman": {
+    "lat": -26.8293959,
+    "lon": -65.2052233,
+    "aproximada": false,
+    "nombre": "CATEDRAL II",
+    "direccion": "San Martin 565",
+    "localidad": "San Miguel de Tucumán"
+  },
+  "farmacenter|av mate de luna 2800|san miguel de tucuman": {
+    "lat": -26.8234604,
+    "lon": -65.2401389,
+    "aproximada": false,
+    "nombre": "FARMACENTER",
+    "direccion": "Av. Mate de Luna 2800",
+    "localidad": "San Miguel de Tucumán"
+  },
+  "plazoleta roca|av nestor kirchner 2310|san miguel de tucuman": {
+    "lat": -26.8377932,
+    "lon": -65.2360984,
+    "aproximada": false,
+    "nombre": "PLAZOLETA ROCA",
+    "direccion": "Av. Nestor Kirchner 2310",
+    "localidad": "San Miguel de Tucumán"
   }
 }
