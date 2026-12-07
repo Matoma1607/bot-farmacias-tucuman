@@ -3262,5 +3262,13 @@
     "nombre": "PLAZOLETA ROCA",
     "direccion": "Av. Nestor Kirchner 2310",
     "localidad": "San Miguel de Tucumán"
+  },
+  "san andres|30 de noviembre 458|san andres": {
+    "lat": -26.8968157,
+    "lon": -65.1789436,
+    "aproximada": false,
+    "nombre": "SAN ANDRES",
+    "direccion": "30 de Noviembre 458",
+    "localidad": "San Andrés"
   }
 }

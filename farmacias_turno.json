@@ -1,168 +1,148 @@
 {
-  "fecha": "06/12/2026",
+  "fecha": "07/12/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "06/12/2026 21:14",
+  "actualizado": "07/12/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "NTRA.SRA. DEL CARMEN",
-        "telefono": "03865 - 481579",
-        "direccion": "AV. MITRE 576"
+        "nombre": "SANTA BARBARA",
+        "telefono": "03865-481126",
+        "direccion": "SARMIENTO Y PELLEGRINI"
+      }
+    ],
+    "Banda del Río Salí": [
+      {
+        "nombre": "FARMASERVIS S.R.L.",
+        "telefono": "",
+        "direccion": "Av. San Martin 162"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "SAN MARTIN",
-        "telefono": "03814820155",
-        "direccion": "SAN MARTIN 270"
+        "nombre": "SAN JORGE",
+        "telefono": "03814820597",
+        "direccion": "AV.FERNANDO PEDRO RIERA 240"
       }
     ],
     "Concepción": [
       {
-        "nombre": "DEL SUR",
-        "telefono": "03865421275",
-        "direccion": "SAN MARTIN Y RUTA NACIONAL 38"
-      },
-      {
-        "nombre": "SAN MARTIN",
-        "telefono": "03865421035",
-        "direccion": "SAN MARTIN 1795"
+        "nombre": "SAN LUCAS",
+        "telefono": "0381-156102602",
+        "direccion": "SAN MARTIN 1523"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "UNION",
-        "telefono": "03863-461963",
-        "direccion": "SARMIENTO 136"
+        "nombre": "LA BOTICA",
+        "telefono": "03863-461011",
+        "direccion": "Diego de Villarroel 256 BºOeste"
       },
       {
-        "nombre": "PEREIRA",
-        "telefono": "",
-        "direccion": "SAN MARTIN 354"
+        "nombre": "VITRA FAMAILLÁ",
+        "telefono": "03863426944",
+        "direccion": "RUTA 38 Y AV. CALCHAQUI"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "ALBERDI",
-        "telefono": "03865 - 472962",
-        "direccion": "Rivadavia 585"
+        "nombre": "SOL",
+        "telefono": "03865 - 472052",
+        "direccion": "Av. Campero 216"
       },
       {
-        "nombre": "FLORES",
-        "telefono": "3865602989",
-        "direccion": "Brown 430"
+        "nombre": "FHARMASEN",
+        "telefono": "",
+        "direccion": "Filgueira Oviedo 941"
       }
     ],
     "La Cocha": [
       {
-        "nombre": "INDEPENDENCIA S.H.",
-        "telefono": "03865-496013",
-        "direccion": "San Martin 93 - Bº Centro"
-      }
-    ],
-    "Lastenia": [
-      {
-        "nombre": "SANTA RITA",
-        "telefono": "4261945",
-        "direccion": "Av. Eva Perón 252"
+        "nombre": "SANTA TERESITA",
+        "telefono": "03865-496163",
+        "direccion": "SARMIENTO 69"
       }
     ],
     "Lules": [
       {
-        "nombre": "9 DE JULIO",
-        "telefono": "03814811438",
-        "direccion": "9 DE JULIO 278"
+        "nombre": "MARIA AUXILIADORA",
+        "telefono": "4812428",
+        "direccion": "Mariano Moreno S/N - loteo Altos de Aconquija - Lot. 15 - Mza. F - Loc. 3"
       }
     ],
     "Monteros": [
       {
-        "nombre": "CRISTO REY",
-        "telefono": "",
-        "direccion": "25 DE MAYO 361"
-      },
+        "nombre": "SANTA MARIA",
+        "telefono": "03863 - 426538",
+        "direccion": "Belgrano 275"
+      }
+    ],
+    "San Andrés": [
       {
-        "nombre": "SAN CARLOS",
-        "telefono": "",
-        "direccion": "AYACUCHO 897"
+        "nombre": "SAN ANDRES",
+        "telefono": "381 5878358",
+        "direccion": "30 de Noviembre 458"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "DEL PUEBLO ESQUINA NORTE",
+        "nombre": "SAN JUDAS TADEO",
+        "telefono": "4309284",
+        "direccion": "Santiago 943"
+      },
+      {
+        "nombre": "JERONIMO",
+        "telefono": "4312786",
+        "direccion": "Muñecas 1095"
+      },
+      {
+        "nombre": "PAULINO",
+        "telefono": "4523860",
+        "direccion": "Rondeau 519"
+      },
+      {
+        "nombre": "CASO",
         "telefono": "",
-        "direccion": "Av. Avellaneda 801"
+        "direccion": "Av. Américo Vespucio 1551"
       },
       {
-        "nombre": "BONFARMA",
-        "telefono": "4211434",
-        "direccion": "Monteagudo 506"
-      },
-      {
-        "nombre": "DEL PUEBLO ROCA",
+        "nombre": "DARUICH TRES",
         "telefono": "",
-        "direccion": "Av. Roca 830"
+        "direccion": "AV. BELGRANO 1849"
       },
       {
-        "nombre": "SAN FRANCISCO SOLANO",
-        "telefono": "4851266",
-        "direccion": "Méjico 3910"
+        "nombre": "SIGLO XXI",
+        "telefono": "03814201044",
+        "direccion": "AV.ALEM 258"
       },
       {
-        "nombre": "SAN PEDRO",
-        "telefono": "4325715",
-        "direccion": "Coronel Zelaya 990"
+        "nombre": "RAFAEL",
+        "telefono": "2550185",
+        "direccion": "Lamadrid 2470"
       },
       {
-        "nombre": "PALIHUE",
-        "telefono": "4975409",
-        "direccion": "Av. Ejercito del Norte 290"
-      },
-      {
-        "nombre": "FAVALORO",
-        "telefono": "2559992",
-        "direccion": "La Rioja 383"
-      },
-      {
-        "nombre": "AMERICANA",
-        "telefono": "4347778",
-        "direccion": "Av. Las Américas 1555"
-      }
-    ],
-    "Simoca": [
-      {
-        "nombre": "ALTO VERDE",
-        "telefono": "3863482164",
-        "direccion": "San Martin 229"
-      },
-      {
-        "nombre": "THAYS",
-        "telefono": "",
-        "direccion": "Av. Congreso 798"
+        "nombre": "MAGISTRAL",
+        "telefono": "2333775",
+        "direccion": "Mexico 2898"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "LALU",
-        "telefono": "4618613",
-        "direccion": "Sargento Cabral 390"
-      },
-      {
-        "nombre": "ROCA",
-        "telefono": "4613236",
-        "direccion": "Av. Roca 445"
+        "nombre": "SAN GABRIEL",
+        "telefono": "4614624",
+        "direccion": "Belgrano 467"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "SANTA MARIA",
-        "telefono": "2578316",
-        "direccion": "Av. Aconquija 1915"
+        "nombre": "CRISTO REY II",
+        "telefono": "4858034",
+        "direccion": "Av. Pte. Perón 1800"
       },
       {
-        "nombre": "RUBIS YERBA BUENA",
-        "telefono": "",
-        "direccion": "Av. Pte. Perón 234"
+        "nombre": "FARMADOT",
+        "telefono": "4351378",
+        "direccion": "Boulevard 9 de Julio 659"
       }
     ]
   }
