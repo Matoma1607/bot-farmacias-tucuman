@@ -3270,5 +3270,21 @@
     "nombre": "SAN ANDRES",
     "direccion": "30 de Noviembre 458",
     "localidad": "San Andrés"
+  },
+  "plazoleta concepcion|espana 1298 esq e padilla|concepcion": {
+    "lat": -27.346813,
+    "lon": -65.5909216,
+    "aproximada": true,
+    "nombre": "PLAZOLETA CONCEPCIÓN",
+    "direccion": "ESPAÑA 1298 ESQ. E. PADILLA",
+    "localidad": "Concepción"
+  },
+  "san pablo|belgrano 10|san andres": {
+    "lat": -26.8981043,
+    "lon": -65.1693106,
+    "aproximada": false,
+    "nombre": "SAN PABLO",
+    "direccion": "Belgrano 10",
+    "localidad": "San Andrés"
   }
 }
