@@ -3286,5 +3286,13 @@
     "nombre": "SAN PABLO",
     "direccion": "Belgrano 10",
     "localidad": "San Andrés"
+  },
+  "benjamin araoz|av benjamin araoz 1101|san miguel de tucuman": {
+    "lat": -26.8358897,
+    "lon": -65.1809567,
+    "aproximada": false,
+    "nombre": "BENJAMIN ARAOZ",
+    "direccion": "Av. Benjamín Araoz 1101",
+    "localidad": "San Miguel de Tucumán"
   }
 }
