@@ -1,176 +1,182 @@
 {
-  "fecha": "09/12/2026",
+  "fecha": "10/12/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "10/12/2026 04:03",
+  "actualizado": "10/12/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "SAN MARTIN DE PORRES",
-        "telefono": "03865-482075",
-        "direccion": "SAN MARTIN 633"
-      }
-    ],
-    "Alderetes": [
-      {
-        "nombre": "LAS SALINAS CENTRO",
-        "telefono": "4940249",
-        "direccion": "Av. Rivadavia 500"
+        "nombre": "CORDOBA",
+        "telefono": "0365485501",
+        "direccion": "AV. SARMIENTO 621"
       }
     ],
     "Banda del Río Salí": [
       {
-        "nombre": "FARMACON",
-        "telefono": "4338917",
-        "direccion": "Av. Monseñor Diaz 271"
+        "nombre": "SANTO CRISTO 2003",
+        "telefono": "4260926",
+        "direccion": "Av. Sto. Cristo 585"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "LIBERTAD",
-        "telefono": "4820234",
-        "direccion": "San Martin 100"
+        "nombre": "SAN NICOLAS II",
+        "telefono": "3816375174",
+        "direccion": "Juan XXIII 391"
       }
     ],
     "Concepción": [
       {
-        "nombre": "BETI",
-        "telefono": "0365 - 424777",
-        "direccion": "San Martin 1289"
+        "nombre": "NASIF",
+        "telefono": "3815350181",
+        "direccion": "Juangorena 1494"
+      },
+      {
+        "nombre": "ITALIANA",
+        "telefono": "03865-422254",
+        "direccion": "OBISPO COLOMBRES 2389"
       }
     ],
-    "El Manantial": [
+    "El Colmenar": [
       {
-        "nombre": "AMADO",
-        "telefono": "4394058",
-        "direccion": "Bernabé Araoz 235"
+        "nombre": "7 DE AGOSTO",
+        "telefono": "",
+        "direccion": "Pedro de Mendoza 2"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "NTRA. SRA. DE FATIMA",
+        "nombre": "SAN RAMON",
         "telefono": "",
-        "direccion": "AV. SAN MARTIN Y PEDRO RIERA"
+        "direccion": "B. MITRE 445"
+      },
+      {
+        "nombre": "MAGNOLIAS",
+        "telefono": "3813584428",
+        "direccion": "Azcuénaga 504"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "LAS MARIAS",
+        "nombre": "AVENIDA ROSA MISTICA",
         "telefono": "",
-        "direccion": "Lucas Cordoba 62"
+        "direccion": "Av. Napoleon Marañon esq. 25 de Mayo"
       },
       {
-        "nombre": "ROBLES CENTRO",
-        "telefono": "03865472965",
-        "direccion": "LIDORO QUINTEROS 582"
+        "nombre": "BELGRANO",
+        "telefono": "",
+        "direccion": "12 de Octubre esq. Pje. Colon"
       }
     ],
-    "Las Talitas": [
+    "La Cocha": [
       {
-        "nombre": "HERMINIA",
-        "telefono": "4372675",
-        "direccion": "Bº. Sta. Rosa"
+        "nombre": "INDEPENDENCIA S.H.",
+        "telefono": "03865-496013",
+        "direccion": "San Martin 93 - Bº Centro"
       }
     ],
     "Lules": [
       {
-        "nombre": "YIBRIL",
+        "nombre": "CENTRAL",
         "telefono": "",
-        "direccion": "Don Bosco y Batalla de Tucumán"
-      },
-      {
-        "nombre": "SAN JOSE",
-        "telefono": "03814811882",
-        "direccion": "ITALIA 249"
+        "direccion": "9 DE JULIO 258"
       }
     ],
     "Monteros": [
       {
-        "nombre": "NICOLAS",
-        "telefono": "03863-428567",
-        "direccion": "COLON 147"
+        "nombre": "NUEVA SANTA TERESITA",
+        "telefono": "",
+        "direccion": "Tucumán 138"
+      },
+      {
+        "nombre": "ALTHEA",
+        "telefono": "",
+        "direccion": "24 DE SEPTIEMBRE 825"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "NAMUNCURA JBJ",
-        "telefono": "",
-        "direccion": "AV JUAN B JUSTO 1809"
+        "nombre": "ADVENIR",
+        "telefono": "4872422",
+        "direccion": "Jujuy 1518"
       },
       {
-        "nombre": "VITAL",
-        "telefono": "2311954",
-        "direccion": "Av. Mate de Luna 2213 - P.B."
+        "nombre": "FARMAS COLON",
+        "telefono": "3813353845",
+        "direccion": "Av. Colon 387"
       },
       {
-        "nombre": "NTRA SEÑORA DE LOURDES",
-        "telefono": "4349158",
-        "direccion": "Ramirez de Velazco 3175"
+        "nombre": "MARIA III",
+        "telefono": "381 - 2348430",
+        "direccion": "Av. Adolfo de la Vega 356"
       },
       {
-        "nombre": "NUEVA",
-        "telefono": "4245654",
-        "direccion": "Lavalle 999"
+        "nombre": "AVENIDA",
+        "telefono": "4381566",
+        "direccion": "Av. Belgrano 2578"
       },
       {
-        "nombre": "PARIS S.F.T.",
-        "telefono": "4216306",
-        "direccion": "Balcarce 473"
+        "nombre": "SUR",
+        "telefono": "2336242",
+        "direccion": "Av. Roca 1099"
       },
       {
-        "nombre": "BARRIO OESTE II",
-        "telefono": "4850585",
-        "direccion": "Belisario Roldan 1211"
+        "nombre": "FACUBEL",
+        "telefono": "3171330",
+        "direccion": "Colombia 2609"
       },
       {
-        "nombre": "JENOA",
-        "telefono": "",
-        "direccion": "Jujuy 3800"
+        "nombre": "RIO SALI",
+        "telefono": "4223392",
+        "direccion": "Av. B.Araoz 1298"
       },
       {
-        "nombre": "BENJAMIN ARAOZ",
-        "telefono": "4229888",
-        "direccion": "Av. Benjamín Araoz 1101"
+        "nombre": "LUJAN",
+        "telefono": "2606792",
+        "direccion": "Av. Mitre 799"
+      },
+      {
+        "nombre": "GANIM",
+        "telefono": "4362431",
+        "direccion": "Bº Sutiaga"
       }
     ],
     "Simoca": [
       {
-        "nombre": "SANTA CECILIA",
-        "telefono": "",
-        "direccion": "Av. Carlos Mario Burieque 76"
+        "nombre": "SAN LUIS GONZAGA",
+        "telefono": "3815333676",
+        "direccion": "SAN MARTIN 560"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "DP TAFI VIEJO",
-        "telefono": "",
-        "direccion": "Av. Alem 568"
-      }
-    ],
-    "Villa Carmela": [
+        "nombre": "PINAR",
+        "telefono": "3815048402",
+        "direccion": "Av. Constitución 3300 - Bº Pinar II - Loc. 1"
+      },
       {
-        "nombre": "ARAUCARIA",
-        "telefono": "4931728",
-        "direccion": "Bº 188 Viviendas - Mza. D - C. 30"
+        "nombre": "ROCIO",
+        "telefono": "",
+        "direccion": "Velez Sarfield 206"
       }
     ],
     "Villa Mariano Moreno": [
       {
-        "nombre": "BLASCE S.R.L.",
-        "telefono": "4373638",
-        "direccion": "Calle 5 Entre 2 y 4"
+        "nombre": "SANTA RITA II",
+        "telefono": "4376702",
+        "direccion": "Calle 12 767"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "DEL PUEBLO DEL SOLAR",
-        "telefono": "4256444",
-        "direccion": "Anzorena 61"
+        "nombre": "FARMAS",
+        "telefono": "4864325",
+        "direccion": "Lobo de la Vega 213"
       },
       {
-        "nombre": "CRISTO REY IV",
+        "nombre": "JULIETA",
         "telefono": "",
-        "direccion": "Av. Solano Vera esq. Las Lanzas"
+        "direccion": "San Martin 760"
       }
     ]
   }

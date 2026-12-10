@@ -3294,5 +3294,13 @@
     "nombre": "BENJAMIN ARAOZ",
     "direccion": "Av. Benjamín Araoz 1101",
     "localidad": "San Miguel de Tucumán"
+  },
+  "7 de agosto|pedro de mendoza 2|el colmenar": {
+    "lat": -26.7917371,
+    "lon": -65.1848084,
+    "aproximada": false,
+    "nombre": "7 DE AGOSTO",
+    "direccion": "Pedro de Mendoza 2",
+    "localidad": "El Colmenar"
   }
 }
