@@ -3302,5 +3302,29 @@
     "nombre": "7 DE AGOSTO",
     "direccion": "Pedro de Mendoza 2",
     "localidad": "El Colmenar"
+  },
+  "san andres|rivadavia 1190|alderetes": {
+    "lat": -26.8097387,
+    "lon": -65.1408713,
+    "aproximada": false,
+    "nombre": "SAN ANDRES",
+    "direccion": "Rivadavia 1190",
+    "localidad": "Alderetes"
+  },
+  "san pablo|san martin 1538|concepcion": {
+    "lat": -27.3454048,
+    "lon": -65.5935702,
+    "aproximada": false,
+    "nombre": "SAN PABLO",
+    "direccion": "SAN MARTIN 1538",
+    "localidad": "Concepción"
+  },
+  "carolina|av solano vera 490|yerba buena": {
+    "lat": -26.82837,
+    "lon": -65.3060348,
+    "aproximada": false,
+    "nombre": "CAROLINA",
+    "direccion": "Av. Solano Vera 490",
+    "localidad": "Yerba Buena"
   }
 }
