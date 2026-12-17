@@ -3326,5 +3326,13 @@
     "nombre": "CAROLINA",
     "direccion": "Av. Solano Vera 490",
     "localidad": "Yerba Buena"
+  },
+  "plazoleta el bosque|av belgrano 2071|san miguel de tucuman": {
+    "lat": -26.8101206,
+    "lon": -65.2450157,
+    "aproximada": false,
+    "nombre": "PLAZOLETA EL BOSQUE",
+    "direccion": "Av. Belgrano 2071",
+    "localidad": "San Miguel de Tucumán"
   }
 }
