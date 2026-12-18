@@ -1,170 +1,155 @@
 {
-  "fecha": "17/12/2026",
+  "fecha": "18/12/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "17/12/2026 18:19",
+  "actualizado": "18/12/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "NUESTRA SEÑORA DEL HUERTO",
-        "telefono": "3865698519",
-        "direccion": "Av. 9 de Julio 1176"
+        "nombre": "SAN MARTIN",
+        "telefono": "03865 - 481839",
+        "direccion": "Juan B. Alberdi 2395"
+      }
+    ],
+    "Alderetes": [
+      {
+        "nombre": "LAS SALINAS",
+        "telefono": "4942935",
+        "direccion": "Av. Rivadavia 1090"
       }
     ],
     "Banda del Río Salí": [
       {
-        "nombre": "NTRA.SRA.DEL VALLE",
-        "telefono": "4260228",
-        "direccion": "Av. Monseñor Diaz 831"
+        "nombre": "CRUZ ALTA",
+        "telefono": "4261438",
+        "direccion": "San Martin 86"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "SAN JORGE",
-        "telefono": "03814820597",
-        "direccion": "AV.FERNANDO PEDRO RIERA 240"
+        "nombre": "PAOLA",
+        "telefono": "03814820354",
+        "direccion": "GARCIA FERNANDEZ 239"
       }
     ],
     "Concepción": [
       {
-        "nombre": "FARMACON",
-        "telefono": "3865696732",
-        "direccion": "San Martin 2751"
-      },
-      {
-        "nombre": "9 DE JULIO",
-        "telefono": "",
-        "direccion": "9 de Julio 584"
-      }
-    ],
-    "El Colmenar": [
-      {
-        "nombre": "DE LA CRUZ",
-        "telefono": "4270490",
-        "direccion": "Av. Gral. J. D. Perón 3395"
+        "nombre": "INMACULADA CONCEPCION",
+        "telefono": "03865421219",
+        "direccion": "SAN MARTIN 2048"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "NTRA. SRA. DE FATIMA",
+        "nombre": "SAN RAMON",
         "telefono": "",
-        "direccion": "AV. SAN MARTIN Y PEDRO RIERA"
+        "direccion": "B. MITRE 445"
+      },
+      {
+        "nombre": "MAGNOLIAS",
+        "telefono": "3813584428",
+        "direccion": "Azcuénaga 504"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "LAS MARIAS",
+        "nombre": "AVENIDA ROSA MISTICA",
         "telefono": "",
-        "direccion": "Lucas Cordoba 62"
+        "direccion": "Av. Napoleon Marañon esq. 25 de Mayo"
       },
       {
-        "nombre": "ROBLES CENTRO",
-        "telefono": "03865472965",
-        "direccion": "LIDORO QUINTEROS 582"
+        "nombre": "BELGRANO",
+        "telefono": "",
+        "direccion": "12 de Octubre esq. Pje. Colon"
       }
     ],
-    "Los Gutiérrez": [
+    "La Cocha": [
       {
-        "nombre": "NORY",
-        "telefono": "4942796",
-        "direccion": "Ruta Gral San Martin KM 9,5"
+        "nombre": "INDEPENDENCIA S.H.",
+        "telefono": "03865-496013",
+        "direccion": "San Martin 93 - Bº Centro"
       }
     ],
     "Lules": [
       {
-        "nombre": "GEDER",
-        "telefono": "03814811747",
-        "direccion": "BELGRANO 305"
+        "nombre": "BRAHIM",
+        "telefono": "03814811570",
+        "direccion": "BELGRANO 31"
       }
     ],
     "Monteros": [
       {
-        "nombre": "SAN FRANCISCO",
-        "telefono": "03863-428171",
-        "direccion": "COLON 246"
+        "nombre": "CENTRAL",
+        "telefono": "03863 - 426835",
+        "direccion": "COLON 38"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "EL CONDOR SCS",
-        "telefono": "4248573",
-        "direccion": "Alberdi 489"
+        "nombre": "AVELLANEDA NORTE",
+        "telefono": "4219399",
+        "direccion": "Av. Sarmiento 199"
       },
       {
-        "nombre": "HORIZONTE",
-        "telefono": "4341291",
-        "direccion": "Venezuela 3600"
-      },
-      {
-        "nombre": "LA ESQUINA",
-        "telefono": "4349389",
-        "direccion": "Sargento Cabral 2050"
-      },
-      {
-        "nombre": "PLAZOLETA",
-        "telefono": "4323175",
-        "direccion": "Av. Rep. del Líbano 987"
-      },
-      {
-        "nombre": "SAN ANTONIO Bº O. PIEDRA BUENA",
-        "telefono": "4285692",
-        "direccion": "Juramento 632"
-      },
-      {
-        "nombre": "INDEPENDENCIA",
+        "nombre": "DEL PUEBLO BELGRANO",
         "telefono": "",
-        "direccion": "Pedro León Gallo y Matheu Mz.3 casa 21,"
+        "direccion": "Av. Belgrano 2847"
       },
       {
-        "nombre": "PLAZOLETA EL BOSQUE",
-        "telefono": "3812066204",
-        "direccion": "Av. Belgrano 2071"
+        "nombre": "JUAN XXIII S.H.",
+        "telefono": "4369561",
+        "direccion": "Av. Roca 1502"
       },
       {
-        "nombre": "DAMIR",
+        "nombre": "PLAZOLETA SUR",
+        "telefono": "4234590",
+        "direccion": "Lavalle 2770"
+      },
+      {
+        "nombre": "SAN ISIDRO",
+        "telefono": "4292939",
+        "direccion": "Jujuy 3255"
+      },
+      {
+        "nombre": "VILLA AMALIA",
+        "telefono": "2342651",
+        "direccion": "Mariano Moreno 1744"
+      },
+      {
+        "nombre": "NIZA",
+        "telefono": "4236241",
+        "direccion": "Av. Ejército del Norte 88"
+      },
+      {
+        "nombre": "FARMA-SALUD MITRE",
         "telefono": "",
-        "direccion": "Jujuy 2133"
-      },
-      {
-        "nombre": "ANCLA",
-        "telefono": "4210856",
-        "direccion": "Av. Juan B. Justo 924"
-      },
-      {
-        "nombre": "CAROLA",
-        "telefono": "4321634",
-        "direccion": "Santiago 1602"
+        "direccion": "Alberdi 440"
       }
     ],
     "Simoca": [
       {
-        "nombre": "SANTA CECILIA",
-        "telefono": "",
-        "direccion": "Av. Carlos Mario Burieque 76"
+        "nombre": "SAN LUIS GONZAGA",
+        "telefono": "3815333676",
+        "direccion": "SAN MARTIN 560"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "LA ESMERALDA",
-        "telefono": "43208648",
-        "direccion": "Bº Lomas de Tafi - Sector VII - Mza. 7 - C. 16"
-      },
-      {
-        "nombre": "JOSEFINA",
-        "telefono": "0381 4615365",
-        "direccion": "9 de Julio 326"
+        "nombre": "SANTA ELENA",
+        "telefono": "2590233",
+        "direccion": "Av. Alem 342"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "VIRGEN DE LA CARIDAD",
-        "telefono": "4353974",
-        "direccion": "Perú 780"
+        "nombre": "ROCIO",
+        "telefono": "",
+        "direccion": "Moreno 550"
       },
       {
-        "nombre": "FIORE",
-        "telefono": "4253807",
-        "direccion": "Bº Telefónico - Mza.H C.15"
+        "nombre": "FLORES",
+        "telefono": "3815899280",
+        "direccion": "Las Rosas 1051"
       }
     ]
   }
