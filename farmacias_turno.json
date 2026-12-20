@@ -1,155 +1,165 @@
 {
-  "fecha": "19/12/2026",
+  "fecha": "20/12/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "19/12/2026 17:33",
+  "actualizado": "20/12/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "SAN MARTIN",
-        "telefono": "03865 - 481839",
-        "direccion": "Juan B. Alberdi 2395"
+        "nombre": "SANTO TOMAS",
+        "telefono": "03865 - 482192",
+        "direccion": "DIEGO DE VILLARROEL Y V.SARSFI"
       }
     ],
     "Alderetes": [
       {
-        "nombre": "LAS SALINAS",
-        "telefono": "4942935",
-        "direccion": "Av. Rivadavia 1090"
-      }
-    ],
-    "Banda del Río Salí": [
-      {
-        "nombre": "CRUZ ALTA",
-        "telefono": "4261438",
-        "direccion": "San Martin 86"
+        "nombre": "ANGAR",
+        "telefono": "4940350",
+        "direccion": "Av. Rivadavia y Benjamín Araoz"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "PAOLA",
-        "telefono": "03814820354",
-        "direccion": "GARCIA FERNANDEZ 239"
+        "nombre": "LIBERTAD",
+        "telefono": "4820234",
+        "direccion": "San Martin 100"
       }
     ],
     "Concepción": [
       {
-        "nombre": "INMACULADA CONCEPCION",
-        "telefono": "03865421219",
-        "direccion": "SAN MARTIN 2048"
+        "nombre": "VIRGEN DEL ROSARIO S.C.S.",
+        "telefono": "03865424064",
+        "direccion": "ITALIA 1211"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "SAN RAMON",
+        "nombre": "SAN JUAN",
         "telefono": "",
-        "direccion": "B. MITRE 445"
+        "direccion": "San Martin 349"
       },
       {
-        "nombre": "MAGNOLIAS",
-        "telefono": "3813584428",
-        "direccion": "Azcuénaga 504"
+        "nombre": "SAN NICOLAS",
+        "telefono": "",
+        "direccion": "Bartolomé Mitre al 600"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "AVENIDA ROSA MISTICA",
+        "nombre": "VASOVI SCS",
         "telefono": "",
-        "direccion": "Av. Napoleon Marañon esq. 25 de Mayo"
+        "direccion": "CAMPERO 514"
       },
       {
-        "nombre": "BELGRANO",
-        "telefono": "",
-        "direccion": "12 de Octubre esq. Pje. Colon"
+        "nombre": "MARIA ROSA MISTICA",
+        "telefono": "03865-471455",
+        "direccion": "AV.SARMIENTO 235"
       }
     ],
     "La Cocha": [
       {
-        "nombre": "INDEPENDENCIA S.H.",
-        "telefono": "03865-496013",
-        "direccion": "San Martin 93 - Bº Centro"
+        "nombre": "SANTA TERESITA",
+        "telefono": "03865-496163",
+        "direccion": "SARMIENTO 69"
       }
     ],
     "Lules": [
       {
-        "nombre": "BRAHIM",
-        "telefono": "03814811570",
-        "direccion": "BELGRANO 31"
+        "nombre": "SAN ISIDRO",
+        "telefono": "4812746",
+        "direccion": "Juan Luis Nogués 98"
       }
     ],
     "Monteros": [
       {
-        "nombre": "CENTRAL",
-        "telefono": "03863 - 426835",
-        "direccion": "COLON 38"
+        "nombre": "PACARA",
+        "telefono": "",
+        "direccion": "Ernesto Padilla180"
+      },
+      {
+        "nombre": "DEL MILAGRO",
+        "telefono": "03865-427943",
+        "direccion": "ALBERDI 260"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "AVELLANEDA NORTE",
-        "telefono": "4219399",
-        "direccion": "Av. Sarmiento 199"
+        "nombre": "ANDALUCIA",
+        "telefono": "4229177",
+        "direccion": "AV.COLON 3094"
       },
       {
-        "nombre": "DEL PUEBLO BELGRANO",
+        "nombre": "LUMAHE",
+        "telefono": "4237625",
+        "direccion": "Santa Fe 1602"
+      },
+      {
+        "nombre": "MARTIN",
+        "telefono": "4860815",
+        "direccion": "Av. Gobernador del Campo 798"
+      },
+      {
+        "nombre": "MABEL",
+        "telefono": "4292574",
+        "direccion": "Matheu 152"
+      },
+      {
+        "nombre": "NUEVA DIZA",
+        "telefono": "2308584",
+        "direccion": "Ayacucho 2500"
+      },
+      {
+        "nombre": "SELECTA",
+        "telefono": "2304294",
+        "direccion": "Av. Belgrano 3901"
+      },
+      {
+        "nombre": "FRANCISCO",
         "telefono": "",
-        "direccion": "Av. Belgrano 2847"
+        "direccion": "Camino del Peru 2079"
       },
       {
-        "nombre": "JUAN XXIII S.H.",
-        "telefono": "4369561",
-        "direccion": "Av. Roca 1502"
-      },
-      {
-        "nombre": "PLAZOLETA SUR",
-        "telefono": "4234590",
-        "direccion": "Lavalle 2770"
-      },
-      {
-        "nombre": "SAN ISIDRO",
-        "telefono": "4292939",
-        "direccion": "Jujuy 3255"
-      },
-      {
-        "nombre": "VILLA AMALIA",
-        "telefono": "2342651",
-        "direccion": "Mariano Moreno 1744"
-      },
-      {
-        "nombre": "NIZA",
-        "telefono": "4236241",
-        "direccion": "Av. Ejército del Norte 88"
-      },
-      {
-        "nombre": "FARMA-SALUD MITRE",
+        "nombre": "SANTA FE",
         "telefono": "",
-        "direccion": "Alberdi 440"
+        "direccion": "Santa Fe 302"
+      },
+      {
+        "nombre": "PLAZOLETA EL ABASTO",
+        "telefono": "4323710",
+        "direccion": "San Lorenzo 1902"
       }
     ],
     "Simoca": [
       {
-        "nombre": "SAN LUIS GONZAGA",
-        "telefono": "3815333676",
-        "direccion": "SAN MARTIN 560"
+        "nombre": "NATIVA",
+        "telefono": "3812377763",
+        "direccion": "Av. Belgrano 150 - Loc. 1"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "SANTA ELENA",
-        "telefono": "2590233",
-        "direccion": "Av. Alem 342"
+        "nombre": "SANTA RITA",
+        "telefono": "4616382",
+        "direccion": "Monteagudo 254"
+      },
+      {
+        "nombre": "PLAZOLETA LOMAS DE TAFI",
+        "telefono": "3208203",
+        "direccion": "SECTOR XIV- MZA 9- CASA"
+      }
+    ],
+    "Villa Carmela": [
+      {
+        "nombre": "VILLA CARMELA",
+        "telefono": "",
+        "direccion": "Camino del Perú y Los Pinos"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "ROCIO",
-        "telefono": "",
-        "direccion": "Moreno 550"
-      },
-      {
-        "nombre": "FLORES",
-        "telefono": "3815899280",
-        "direccion": "Las Rosas 1051"
+        "nombre": "PLAZOLETA YERBA BUENA",
+        "telefono": "4251370",
+        "direccion": "AV. Aconquija 2099"
       }
     ]
   }
