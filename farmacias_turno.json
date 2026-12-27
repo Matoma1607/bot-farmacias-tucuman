@@ -1,170 +1,170 @@
 {
-  "fecha": "26/12/2026",
+  "fecha": "27/12/2026",
   "turno": "de 08:00 de ese dia a 08:00 del dia siguiente",
   "fuente": "https://cofatuc.org.ar/farmacias-de-turno-2/",
-  "actualizado": "26/12/2026 17:59",
+  "actualizado": "27/12/2026 11:11",
   "localidades": {
     "Aguilares": [
       {
-        "nombre": "DEL MILAGRO S.R.L.",
-        "telefono": "03865483253",
-        "direccion": "J.B.ALBERDI 864"
-      }
-    ],
-    "Alderetes": [
-      {
-        "nombre": "SAN FRANCISCO",
-        "telefono": "4940499",
-        "direccion": "Ruta 304 - KM 6.5 S/N"
+        "nombre": "E&A",
+        "telefono": "",
+        "direccion": "Av. Mitre 1575 - Loc. 3 y 4"
       }
     ],
     "Bella Vista": [
       {
-        "nombre": "SAN MARTIN",
-        "telefono": "03814820155",
-        "direccion": "SAN MARTIN 270"
+        "nombre": "SAN JORGE",
+        "telefono": "03814820597",
+        "direccion": "AV.FERNANDO PEDRO RIERA 240"
       }
     ],
     "Concepción": [
       {
-        "nombre": "BOERO",
-        "telefono": "03865421100",
-        "direccion": "ROCA Y HAIMES"
+        "nombre": "MADRAS",
+        "telefono": "03865 - 421889",
+        "direccion": "Italia Esq. Roca"
+      }
+    ],
+    "El Manantial": [
+      {
+        "nombre": "SIRGA",
+        "telefono": "4396719",
+        "direccion": "Camino de Sirga y San Martín local 6 y 7"
       }
     ],
     "Famaillá": [
       {
-        "nombre": "SAN RAMON",
+        "nombre": "SAN JUAN",
         "telefono": "",
-        "direccion": "B. MITRE 445"
+        "direccion": "San Martin 349"
       },
       {
-        "nombre": "MAGNOLIAS",
-        "telefono": "3813584428",
-        "direccion": "Azcuénaga 504"
+        "nombre": "SAN NICOLAS",
+        "telefono": "",
+        "direccion": "Bartolomé Mitre al 600"
       }
     ],
     "Juan Bautista Alberdi": [
       {
-        "nombre": "AVENIDA ROSA MISTICA",
+        "nombre": "VASOVI SCS",
         "telefono": "",
-        "direccion": "Av. Napoleon Marañon esq. 25 de Mayo"
+        "direccion": "CAMPERO 514"
       },
       {
-        "nombre": "BELGRANO",
-        "telefono": "",
-        "direccion": "12 de Octubre esq. Pje. Colon"
+        "nombre": "MARIA ROSA MISTICA",
+        "telefono": "03865-471455",
+        "direccion": "AV.SARMIENTO 235"
       }
     ],
     "La Cocha": [
       {
-        "nombre": "INDEPENDENCIA S.H.",
-        "telefono": "03865-496013",
-        "direccion": "San Martin 93 - Bº Centro"
+        "nombre": "SANTA TERESITA",
+        "telefono": "03865-496163",
+        "direccion": "SARMIENTO 69"
       }
     ],
     "Lastenia": [
       {
-        "nombre": "DE LA ROSA ESTE",
-        "telefono": "4879881",
-        "direccion": "Camino del Carmen"
+        "nombre": "LASTENIA",
+        "telefono": "4260813",
+        "direccion": "Tornquis 501"
       }
     ],
     "Lules": [
       {
-        "nombre": "MARTINEZ",
-        "telefono": "03814811472",
-        "direccion": "ALMIRANTE BROWN 282"
+        "nombre": "HYGEIA",
+        "telefono": "0381 - 4815883",
+        "direccion": "Av. Roca 205 - Loc. 6"
       }
     ],
     "Monteros": [
       {
-        "nombre": "LA PROVIDENCIA",
-        "telefono": "03863426545",
-        "direccion": "J.B.ALBERDI 55"
+        "nombre": "MONTEROS",
+        "telefono": "",
+        "direccion": "Mariano Moreno 270"
+      },
+      {
+        "nombre": "SANTA MARIA HOSPITAL",
+        "telefono": "3863428947",
+        "direccion": "IGNACIO SARROZA 193 ESQ. SARMIENTO"
+      },
+      {
+        "nombre": "VITRA HOSPITAL",
+        "telefono": "03816789734",
+        "direccion": "IGNACIO SARROZA 193"
       }
     ],
     "San Miguel de Tucumán": [
       {
-        "nombre": "ACCESO NORTE",
-        "telefono": "2543804",
-        "direccion": "Av. Rep. del Líbano 2501"
-      },
-      {
-        "nombre": "PLAZOLETA LAS HERAS",
-        "telefono": "3815075820",
-        "direccion": "LAS HERAS 702"
-      },
-      {
-        "nombre": "EL NOGAL",
-        "telefono": "4398752",
-        "direccion": "Av. Mitre 448"
-      },
-      {
-        "nombre": "DEL PUEBLO URQUIZA",
+        "nombre": "CATEDRAL II",
         "telefono": "",
-        "direccion": "25 de Mayo 791"
+        "direccion": "San Martin 565"
       },
       {
-        "nombre": "PLAZOLETA BELGRANO",
-        "telefono": "4238659",
-        "direccion": "Av.Belgrano 1625"
+        "nombre": "PLAZOLETA ROCA",
+        "telefono": "3815865149",
+        "direccion": "Av. Nestor Kirchner 2310"
       },
       {
-        "nombre": "TODOFARMA",
-        "telefono": "4246541",
-        "direccion": "Las Piedras 1218"
+        "nombre": "FARMACENTER",
+        "telefono": "0381 423-3115",
+        "direccion": "Av. Mate de Luna 2800"
       },
       {
-        "nombre": "MALAGA",
+        "nombre": "PRIMAVERA NORTE",
+        "telefono": "2326703",
+        "direccion": "Monteagudo 602"
+      },
+      {
+        "nombre": "MARICEL",
+        "telefono": "4300092",
+        "direccion": "Junin 1280"
+      },
+      {
+        "nombre": "LIMAY",
         "telefono": "",
-        "direccion": "Av. Sarmiento 87"
+        "direccion": "Paraguay 4565"
       },
       {
-        "nombre": "VALENTINA",
-        "telefono": "2322949",
-        "direccion": "Bolivar 1845"
+        "nombre": "LAMADRID",
+        "telefono": "",
+        "direccion": "Lamadrid 1391"
       },
       {
-        "nombre": "LA PAMPA SRL",
-        "telefono": "4391262",
-        "direccion": "Pje. Pampa 4025"
+        "nombre": "FEPUT",
+        "telefono": "4505326",
+        "direccion": "Bº FEPUT"
       },
       {
-        "nombre": "ALEM S.C.S.",
-        "telefono": "4362471",
-        "direccion": "Av. Alem 1021"
+        "nombre": "ECHEVERRIA",
+        "telefono": "",
+        "direccion": "Necochea 2168"
       }
     ],
     "Simoca": [
       {
-        "nombre": "SAN LUIS GONZAGA",
-        "telefono": "3815333676",
-        "direccion": "SAN MARTIN 560"
+        "nombre": "NATIVA",
+        "telefono": "3812377763",
+        "direccion": "Av. Belgrano 150 - Loc. 1"
       }
     ],
     "Tafí Viejo": [
       {
-        "nombre": "SAN SEBASTIAN",
-        "telefono": "4156588",
-        "direccion": "Laprida 582"
-      },
-      {
-        "nombre": "PINAR STORE",
-        "telefono": "",
-        "direccion": "AV. CONSTITUCION 2400"
+        "nombre": "D ANDREA",
+        "telefono": "4616949",
+        "direccion": "Av. Saenz Peña 923"
       }
     ],
     "Yerba Buena": [
       {
-        "nombre": "YERBA BUENA",
-        "telefono": "3814127817",
-        "direccion": "Av. Pte. Perón y Camino del Perú"
+        "nombre": "BERNY",
+        "telefono": "3813008310",
+        "direccion": "Pedro de Villalba 498"
       },
       {
-        "nombre": "CRISTO REY I",
-        "telefono": "4353024",
-        "direccion": "Av. Aconquija 811 - Loc. 3 y 4"
+        "nombre": "CALCAGNO YERBA BUENA",
+        "telefono": "4258836",
+        "direccion": "Lamadrid 1031"
       }
     ]
   }
