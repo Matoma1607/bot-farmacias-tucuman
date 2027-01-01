@@ -1,5 +1,7 @@
 # Bot de farmacias de turno de Tucumán 💊
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=tucuman-duty-pharmacies)
+
 Bot de WhatsApp que responde, en segundos, cuáles son las farmacias de turno más cercanas en Tucumán.
 
 ## Qué hace
